@@ -28,3 +28,4 @@ Flask==3.1.2
 Flask-Session==0.8.0
 python-binance==1.0.34
 cachelib==0.13.0
+gunicorn==21.2.0
